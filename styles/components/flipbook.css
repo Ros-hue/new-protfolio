@@ -1,0 +1,68 @@
+.flipbook-section {
+  margin-bottom: 4rem;
+}
+
+.flipbook-hint {
+  font-family: var(--font-primary);
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+  margin-top: 0.5rem;
+}
+
+.blog-flipbook {
+  margin: 2.5rem auto 0;
+}
+
+.blog-flipbook .page {
+  background-color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--color-shadow-light);
+  overflow: hidden;
+}
+
+.blog-flipbook .page img {
+  max-width: 78%;
+  max-height: 72%;
+  object-fit: contain;
+  border-radius: var(--radius-small);
+  box-shadow: var(--shadow-card);
+}
+
+.blog-flipbook .page small {
+  font-family: var(--font-primary);
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.blog-flipbook .hard {
+  background: var(--color-primary);
+  color: var(--color-black);
+  border: var(--border-width-medium) solid var(--color-black);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  padding: 1.5rem;
+  font-family: var(--font-secondary);
+}
+
+.blog-flipbook .hard h2 {
+  font-size: clamp(1.4rem, 3vw + 0.5rem, 2.2rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.blog-flipbook .hard small {
+  font-family: var(--font-primary);
+  font-size: 0.85rem;
+  opacity: 0.75;
+}

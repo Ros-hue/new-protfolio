@@ -1,0 +1,67 @@
+/* ===== Custom cursor — Marvel Spider-Man pack by Sweezy Cursors (https://sweezy-cursors.com/)
+   Driven by custom-cursor.js using the PNGs from curser/ so it works in every
+   desktop browser (Safari ignores .cur files). Touch devices are unaffected. ===== */
+
+/* Hide the native cursor only when the script is running */
+html.spidey-on,
+html.spidey-on * {
+  cursor: none;
+}
+
+/* Keep the native text beam where users type (custom cursor hides itself there) */
+html.spidey-on :is(
+  textarea,
+  input[type='text'],
+  input[type='email'],
+  input[type='password'],
+  input[type='search'],
+  input[type='tel'],
+  input[type='url'],
+  input[type='number']
+) {
+  cursor: text;
+}
+
+.spidey-cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 38px;
+  height: 38px;
+  /* Offset so the fingertip sits on the real pointer position */
+  margin-left: -7px;
+  margin-top: -5px;
+  background-image: url('../../curser/Marvel Spider-Man Hand & Head Retro Cursor--cursor--SweezyCursors.png');
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  pointer-events: none;
+  z-index: 2147483647;
+  opacity: 0;
+  scale: 1;
+  transition: scale var(--duration-fast) var(--ease-out);
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.35));
+  will-change: transform;
+}
+
+.spidey-cursor.is-active {
+  opacity: 1;
+}
+
+.spidey-cursor.is-pointer {
+  background-image: url('../../curser/Marvel Spider-Man Hand & Head Retro Cursor--pointer--SweezyCursors.png');
+}
+
+.spidey-cursor.is-pressed {
+  scale: 0.85;
+}
+
+.spidey-cursor.is-over-text {
+  opacity: 0;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .spidey-cursor {
+    display: none;
+  }
+}

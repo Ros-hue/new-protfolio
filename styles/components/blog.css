@@ -1,0 +1,86 @@
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--gap-xl);
+  padding-bottom: 4rem;
+}
+
+.blog-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-white);
+  border: var(--border-width-thick) solid var(--color-black);
+  border-radius: var(--radius-medium);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-card);
+  transition:
+    transform var(--duration-fast) var(--ease-bouncy),
+    box-shadow var(--duration-medium) var(--ease-default),
+    border-color var(--duration-medium) var(--ease-default);
+}
+
+.blog-card:hover {
+  transform: var(--transform-scale-hover-small);
+  box-shadow: var(--shadow-card-hover);
+  border-color: var(--color-primary);
+}
+
+.blog-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap-small);
+  margin-bottom: 1rem;
+}
+
+.blog-date {
+  font-family: var(--font-primary);
+  font-size: 0.8rem;
+  letter-spacing: 0.03em;
+  color: var(--color-text-light);
+}
+
+.blog-category {
+  font-family: var(--font-primary);
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-black);
+  background-color: var(--color-primary);
+  border-radius: var(--radius-pill);
+  padding: 0.3em 0.8em;
+  white-space: nowrap;
+}
+
+.blog-card-title {
+  font-family: var(--font-secondary);
+  font-size: clamp(1.15rem, 2vw + 0.5rem, 1.45rem);
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--color-black);
+  margin: 0 0 0.75rem 0;
+}
+
+.blog-card-excerpt {
+  font-family: var(--font-primary);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--color-text-light);
+  margin: 0 0 1.25rem 0;
+  flex-grow: 1;
+}
+
+.blog-read-more {
+  align-self: flex-start;
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-black);
+  text-decoration: none;
+  border-bottom: var(--border-width-medium) solid transparent;
+  transition: border-color var(--duration-fast) var(--ease-default);
+}
+
+.blog-read-more:hover {
+  border-color: var(--color-primary);
+}
